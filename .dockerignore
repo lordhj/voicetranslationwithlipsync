@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Git
+.git/
+.gitignore
+
+# Application Data (will be created fresh)
+app/data/uploads/
+app/data/outputs/
+app/data/jobs/
+
+# Model Cache (will be downloaded)
+.cache/
+*.pth
+*.pt
+wav2lip/
+
+# Documentation
+README.md
+*.md
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Logs
+*.log
+logs/
+
+# Testing
+tests/
+.pytest_cache/
+.coverage
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose.yml
